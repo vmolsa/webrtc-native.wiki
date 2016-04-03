@@ -1,14 +1,14 @@
-# Install prebuilt module
+### Install prebuilt module
 
 ````
 npm install webrtc-native --save
 ````
 
-# Prerequisite software
+### Prerequisite software
 
 Checkout [prerequisites](https://github.com/vmolsa/webrtc-native/wiki/)
 
-# Building from source
+### Building from source
 
 ````
 git clone https://github.com/vmolsa/webrtc-native
