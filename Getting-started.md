@@ -6,7 +6,7 @@ npm install webrtc-native --save
 
 ### Prerequisite software
 
-Checkout [prerequisites](https://github.com/vmolsa/webrtc-native/wiki/)
+Checkout [prerequisites](https://github.com/vmolsa/webrtc-native/wiki/Prerequisites)
 
 ### Building from source
 
