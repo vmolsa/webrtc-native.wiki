@@ -1,0 +1,2 @@
+- Add ARM support (BeagleBone, Raspberry Pi)
+- Add support for screencast
