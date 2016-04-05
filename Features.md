@@ -6,8 +6,8 @@
 | RTP DataChannels                                 |   Untested    |       x       |      x        |
 | Video streaming to browser                       |   Untested    |       -       |   Untested    |
 | Audio streaming to browser                       |   Untested    |       x       |   Untested    |
-| Video capturing from MediaStreamTrack to webm    | Unimplemented | Unimplemented | Unimplemented |
-| Audio capturing from MediaStreamTrack to wav     | Unimplemented | Unimplemented | Unimplemented |
-| webm video source to MediaStreamTrack            | Unimplemented | Unimplemented | Unimplemented |
-| wav audio source to MediaStreamTrack             | Unimplemented | Unimplemented | Unimplemented |
+| Video capturing from MediaStreamTrack to WebM    | Unimplemented | Unimplemented | Unimplemented |
+| Audio capturing from MediaStreamTrack to WAV     | Unimplemented | Unimplemented | Unimplemented |
+| WebM video source to MediaStreamTrack            | Unimplemented | Unimplemented | Unimplemented |
+| WAV audio source to MediaStreamTrack             | Unimplemented | Unimplemented | Unimplemented |
 | WebRTC MCU                                       | Unimplemented | Unimplemented | Unimplemented |
