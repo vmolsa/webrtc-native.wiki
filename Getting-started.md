@@ -30,7 +30,7 @@ XCode 3.0 or higher
 
 #### Linux (Ubuntu, Fedora, ...)
 
-Checkout [prerequisites](https://chromium.googlesource.com/chromium/src/+/master/docs/linux_build_instructions_prerequisites.md)
+Checkout [prerequisites](https://chromium.googlesource.com/chromium/src/+/master/docs/linux_build_instructions.md)
 
 
 ### Building from source
